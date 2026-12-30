@@ -1,0 +1,8 @@
+:HL["/heartiva/_next/static/chunks/0t5d6b5rgnbno.css","style"]
+:HL["/heartiva/_next/static/chunks/3mh7okqozcjcf.css","style"]
+:HL["/heartiva/_next/static/media/2810fda8f234eb20-s.p.2c0pkezzij_il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/heartiva/_next/static/media/65341aea9fb91af5-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/heartiva/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"prescription","h":96,"c":"$Q2"}]]
+0:{"b":"LBBObZG8rA47LhnLFlPzL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
